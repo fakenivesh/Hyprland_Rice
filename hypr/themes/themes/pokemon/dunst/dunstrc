@@ -1,0 +1,48 @@
+[global]
+    monitor = 0
+    follow = mouse
+    width = 340
+    height = 180
+    origin = top-right
+    offset = 14x42
+    notification_limit = 5
+    progress_bar = true
+    indicate_hidden = yes
+    transparency = 5
+    separator_height = 2
+    padding = 14
+    horizontal_padding = 14
+    frame_width = 2
+    frame_color = "#e94350"
+    separator_color = frame
+    font = JetBrainsMono Nerd Font 10
+    markup = full
+    format = "<b>%s</b>\n%b"
+    alignment = left
+    vertical_alignment = center
+    word_wrap = yes
+    ellipsize = middle
+    stack_duplicates = true
+    icon_position = left
+    min_icon_size = 32
+    max_icon_size = 64
+    sticky_history = yes
+    history_length = 20
+    browser = /usr/bin/xdg-open
+    corner_radius = 10
+
+[urgency_low]
+    background = "#171e2b"
+    foreground = "#c5d4e8"
+    timeout = 5
+
+[urgency_normal]
+    background = "#222b3b"
+    foreground = "#edf2f7"
+    timeout = 8
+
+[urgency_critical]
+    background = "#3a202b"
+    foreground = "#ffffff"
+    frame_color = "#ff5964"
+    timeout = 0
